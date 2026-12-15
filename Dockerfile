@@ -21,7 +21,7 @@
 # are pinned by digest; Dependabot moves the digests.
 # It runs on the builder's own platform and cross-compiles, so a multi-arch
 # build does not compile Go under emulation.
-FROM --platform=$BUILDPLATFORM golang:1.26.10-bookworm@sha256:632dff7351799a5a9954a48dc06670ade72ee44e8c351cdc0e5a57af2fea21af AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS build
 
 WORKDIR /src
 
